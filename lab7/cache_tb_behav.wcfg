@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="cache_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="cache_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="11194210000fs"></ZoomStartTime>
+      <ZoomEndTime time="11216950001fs"></ZoomEndTime>
+      <Cursor1Time time="11198950000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="175"></NameColumnWidth>
+      <ValueColumnWidth column_width="144"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="43" />
+   <wvobject fp_name="/cache_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/rstn" type="logic">
+      <obj_property name="ElementShortName">rstn</obj_property>
+      <obj_property name="ObjectShortName">rstn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/stat" type="logic">
+      <obj_property name="ElementShortName">stat</obj_property>
+      <obj_property name="ObjectShortName">stat</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/addr" type="array">
+      <obj_property name="ElementShortName">addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">addr[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/r_req" type="logic">
+      <obj_property name="ElementShortName">r_req</obj_property>
+      <obj_property name="ObjectShortName">r_req</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/w_req" type="logic">
+      <obj_property name="ElementShortName">w_req</obj_property>
+      <obj_property name="ObjectShortName">w_req</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/w_data" type="array">
+      <obj_property name="ElementShortName">w_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">w_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/r_data" type="array">
+      <obj_property name="ElementShortName">r_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">r_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/data" type="array">
+      <obj_property name="ElementShortName">data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/hit" type="logic">
+      <obj_property name="ElementShortName">hit</obj_property>
+      <obj_property name="ObjectShortName">hit</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/diff" type="logic">
+      <obj_property name="ElementShortName">diff</obj_property>
+      <obj_property name="ObjectShortName">diff</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/w_index" type="array">
+      <obj_property name="ElementShortName">w_index[2:0]</obj_property>
+      <obj_property name="ObjectShortName">w_index[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/data_bram2/ram[0]" type="array">
+      <obj_property name="ElementShortName">[0][127:0]</obj_property>
+      <obj_property name="ObjectShortName">[0][127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/data_bram2/ram[5]" type="array">
+      <obj_property name="ElementShortName">[5][127:0]</obj_property>
+      <obj_property name="ObjectShortName">[5][127:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/data_bram1/ram[5]" type="array">
+      <obj_property name="ElementShortName">[5][127:0]</obj_property>
+      <obj_property name="ObjectShortName">[5][127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/Age1[6]" type="logic">
+      <obj_property name="ElementShortName">[6]</obj_property>
+      <obj_property name="ObjectShortName">[6]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/Age2[6]" type="logic">
+      <obj_property name="ElementShortName">[6]</obj_property>
+      <obj_property name="ObjectShortName">[6]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/Age1[5]" type="logic">
+      <obj_property name="ElementShortName">[5]</obj_property>
+      <obj_property name="ObjectShortName">[5]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/Age2[5]" type="logic">
+      <obj_property name="ElementShortName">[5]</obj_property>
+      <obj_property name="ObjectShortName">[5]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/r_index" type="array">
+      <obj_property name="ElementShortName">r_index[2:0]</obj_property>
+      <obj_property name="ObjectShortName">r_index[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/data_bram2/waddr" type="array">
+      <obj_property name="ElementShortName">waddr[2:0]</obj_property>
+      <obj_property name="ObjectShortName">waddr[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/data_bram2/we" type="logic">
+      <obj_property name="ElementShortName">we</obj_property>
+      <obj_property name="ObjectShortName">we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/CS" type="array">
+      <obj_property name="ElementShortName">CS[2:0]</obj_property>
+      <obj_property name="ObjectShortName">CS[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/hit_num_reg" type="logic">
+      <obj_property name="ElementShortName">hit_num_reg</obj_property>
+      <obj_property name="ObjectShortName">hit_num_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/miss" type="logic">
+      <obj_property name="ElementShortName">miss</obj_property>
+      <obj_property name="ObjectShortName">miss</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/mem_ready" type="logic">
+      <obj_property name="ElementShortName">mem_ready</obj_property>
+      <obj_property name="ObjectShortName">mem_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/mem_addr" type="array">
+      <obj_property name="ElementShortName">mem_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/mem_r_data" type="array">
+      <obj_property name="ElementShortName">mem_r_data[127:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_r_data[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/mem_w_data" type="array">
+      <obj_property name="ElementShortName">mem_w_data[127:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_w_data[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/word_offset" type="array">
+      <obj_property name="ElementShortName">word_offset[1:0]</obj_property>
+      <obj_property name="ObjectShortName">word_offset[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/op" type="logic">
+      <obj_property name="ElementShortName">op</obj_property>
+      <obj_property name="ObjectShortName">op</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/test_cnt" type="array">
+      <obj_property name="ElementShortName">test_cnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">test_cnt[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/mem_r" type="logic">
+      <obj_property name="ElementShortName">mem_r</obj_property>
+      <obj_property name="ObjectShortName">mem_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/valid1" type="logic">
+      <obj_property name="ElementShortName">valid1</obj_property>
+      <obj_property name="ObjectShortName">valid1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/dirty1" type="logic">
+      <obj_property name="ElementShortName">dirty1</obj_property>
+      <obj_property name="ObjectShortName">dirty1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/valid2" type="logic">
+      <obj_property name="ElementShortName">valid2</obj_property>
+      <obj_property name="ObjectShortName">valid2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/cache_inst/dirty2" type="logic">
+      <obj_property name="ElementShortName">dirty2</obj_property>
+      <obj_property name="ObjectShortName">dirty2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/mem_w" type="logic">
+      <obj_property name="ElementShortName">mem_w</obj_property>
+      <obj_property name="ObjectShortName">mem_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/mem_addr" type="array">
+      <obj_property name="ElementShortName">mem_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_addr[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/mem_w_data" type="array">
+      <obj_property name="ElementShortName">mem_w_data[127:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_w_data[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/mem_r_data" type="array">
+      <obj_property name="ElementShortName">mem_r_data[127:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_r_data[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/mem_ready" type="logic">
+      <obj_property name="ElementShortName">mem_ready</obj_property>
+      <obj_property name="ObjectShortName">mem_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cache_tb/test_addr" type="array">
+      <obj_property name="ElementShortName">test_addr[0:2999][9:0]</obj_property>
+      <obj_property name="ObjectShortName">test_addr[0:2999][9:0]</obj_property>
+   </wvobject>
+</wave_config>

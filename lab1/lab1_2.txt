@@ -1,0 +1,54 @@
+.data
+a:
+.word 1
+
+.text
+#N at r2
+#final_result_h at r3, l at r4
+#temp_h at r5, l at r6
+#a_n_h at r7, l at r8
+#a_n+1_h at r9, l at r10
+#r11: now we get a_r11
+#r12:max_value
+li.w r2, 53
+li.w r12, 0xffffffff
+li.w r13, 1
+li.w r14, 1
+li.w r3, 0
+li.w r4, 1
+li.w r5, 0
+li.w r6, 1
+li.w r7, 0
+li.w r8, 1
+li.w r9, 0
+li.w r10, 1
+li.w r18, 2
+#if N == 1
+beq r2, r13, end
+#if N == 2
+beq r2, r14, end
+#else 
+loop:
+#first judge max or not
+sub.w r15, r12, r8
+#r16 is cout
+li.w r16, 0
+bgeu r15, r10, not_max
+addi.w r16, r16, 1
+not_max:
+add.w r6, r8, r10
+add.w r5, r7, r9
+add.w r5, r5, r16
+#update a_n
+addi.w r7, r9, 0
+addi.w r8, r10, 0
+#updatw a_n+1
+addi.w r9, r5, 0
+addi.w r10, r6, 0
+#now we get a_r18
+addi.w r18, r18, 1
+beq r18, r2, end
+blt r18, r2, loop
+end:
+addi.w r3, r5, 0
+addi.w r4, r6, 0

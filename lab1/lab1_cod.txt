@@ -1,0 +1,34 @@
+.data
+a:
+.word 1
+
+.text
+#N at r2
+#result at r7, final at r3
+#a_n at r9, a_n+1 at r10
+li.w r2, 10
+li.w r5, 1
+li.w r6, 2
+li.w r7, 1
+li.w r9, 1
+li.w r10, 1
+#r8: now we get a_r8
+li.w r8, 2
+#if N == 1
+beq r2, r5, end
+#if N == 2
+beq r2, r6, end
+#else 
+loop:
+add.w r7, r9, r10
+#update a_n
+addi.w r9, r10, 0
+#updatw a_n+1
+addi.w r10, r7, 0
+
+addi.w r8, r8, 1
+beq r8, r2, end
+blt r8, r2, loop
+end:
+addi.w r3, r7, 0
+    
